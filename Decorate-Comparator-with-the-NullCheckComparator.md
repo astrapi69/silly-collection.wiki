@@ -34,6 +34,9 @@ public class LocaleComparator implements Comparator<Locale>
 
 }
 ```
+
+We can now decorate that LocaleComparator like this:
+
 ```java
 
 
